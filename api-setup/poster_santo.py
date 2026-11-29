@@ -32,6 +32,56 @@ except Exception:
 
 # data -> dict(feed=[arquivos], feed_lote, feed_secao, story=arquivo|None, story_lote)
 CAL_SANTO = {
+    "2026-12-01": {
+        "feed": ["frase03_teresa_convida_a_todos_escrita.mp4"], "feed_lote": "lote-frases-semanal-1811",
+        "feed_secao": "## FRASE TERESA CONVIDA A TODOS",
+        "story": "frase03_teresa_convida_a_todos_story.png", "story_lote": "lote-frases-semanal-1811",
+    },
+    "2026-12-02": {
+        "feed": ["frase04_joao_cruz_noite_ditosa_escrita.mp4"], "feed_lote": "lote-frases-semanal-1811",
+        "feed_secao": "## FRASE JOAO CRUZ NOITE DITOSA",
+        "story": "frase04_joao_cruz_noite_ditosa_story.png", "story_lote": "lote-frases-semanal-1811",
+    },
+    "2026-12-04": {
+        "feed": ["frase05_teresinha_crianca_dormindo_escrita.mp4"], "feed_lote": "lote-frases-semanal-1811",
+        "feed_secao": "## FRASE TERESINHA CRIANCA DORMINDO",
+        "story": "frase05_teresinha_crianca_dormindo_story.png", "story_lote": "lote-frases-semanal-1811",
+    },
+    "2026-12-05": {
+        "feed": ["frase06_teresa_buscando_a_deus_escrita.mp4"], "feed_lote": "lote-frases-semanal-1811",
+        "feed_secao": "## FRASE TERESA BUSCANDO A DEUS",
+        "story": "frase06_teresa_buscando_a_deus_story.png", "story_lote": "lote-frases-semanal-1811",
+    },
+    "2026-12-06": {
+        "feed": ["frase01_joao_cruz_olhos_so_nele_escrita.mp4"], "feed_lote": "lote-frases-semanal-2511",
+        "feed_secao": "## FRASE 1 JOAO CRUZ OLHOS SO NELE",
+        "story": "frase01_joao_cruz_olhos_so_nele_story.png", "story_lote": "lote-frases-semanal-2511",
+    },
+    "2026-12-07": {
+        "feed": ["frase02_joao_cruz_grandeza_humildade_escrita.mp4"], "feed_lote": "lote-frases-semanal-2511",
+        "feed_secao": "## FRASE 2 JOAO CRUZ GRANDEZA HUMILDADE",
+        "story": "frase02_joao_cruz_grandeza_humildade_story.png", "story_lote": "lote-frases-semanal-2511",
+    },
+    "2026-12-10": {
+        "feed": ["frase03_teresa_bom_amigo_aridez_escrita.mp4"], "feed_lote": "lote-frases-semanal-2511",
+        "feed_secao": "## FRASE 3 TERESA BOM AMIGO ARIDEZ",
+        "story": "frase03_teresa_bom_amigo_aridez_story.png", "story_lote": "lote-frases-semanal-2511",
+    },
+    "2026-12-11": {
+        "feed": ["frase04_edith_primeira_hora_escrita.mp4"], "feed_lote": "lote-frases-semanal-2511",
+        "feed_secao": "## FRASE 4 EDITH PRIMEIRA HORA",
+        "story": "frase04_edith_primeira_hora_story.png", "story_lote": "lote-frases-semanal-2511",
+    },
+    "2026-12-15": {
+        "feed": ["frase05_teresa_pastores_cordeiro_escrita.mp4"], "feed_lote": "lote-frases-semanal-2511",
+        "feed_secao": "## FRASE 5 TERESA PASTORES CORDEIRO",
+        "story": "frase05_teresa_pastores_cordeiro_story.png", "story_lote": "lote-frases-semanal-2511",
+    },
+    "2026-12-16": {
+        "feed": ["frase06_teresinha_noite_luminosa_natal_escrita.mp4"], "feed_lote": "lote-frases-semanal-2511",
+        "feed_secao": "## FRASE 6 TERESINHA NOITE LUMINOSA NATAL",
+        "story": "frase06_teresinha_noite_luminosa_natal_story.png", "story_lote": "lote-frases-semanal-2511",
+    },
     "2026-11-20": {
         "feed": ["frase02_teresa_conduzir_ao_amor_escrita.mp4"], "feed_lote": "lote-frases-semanal-1111",
         "feed_secao": "## FRASE TERESA CONDUZIR AO AMOR",
@@ -320,6 +370,11 @@ CAL_SANTO = {
 }
 # SEGUNDA peca do mesmo dia (data -> mesmo formato de CAL_SANTO). Postada logo depois da primeira.
 CAL_SANTO_2 = {
+    "2026-12-07": {
+        "feed": ["ambrosio_card.png"], "feed_lote": "lote-santo-ambrosio",
+        "feed_secao": "## FEED",
+        "story": "ambrosio_story.png", "story_lote": "lote-santo-ambrosio",
+    },
     "2026-11-27": {
         "feed": ["medalha_card.png"], "feed_lote": "lote-santo-medalha-milagrosa",
         "feed_secao": "## FEED",
