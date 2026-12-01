@@ -157,3 +157,4 @@
 [2026-11-27 18:40:13] AVISO 2026-11-27: checagem 'ja no ar' falhou (RuntimeError('GET 17841401526820437/media -> 400: {"error":{"message":"Error validating access token: The session has been invalidated because the use) NAO posto (nao arriscar duplicata).
 [2026-11-28 17:36:46] sem santo do dia para hoje (2026-11-28) — nada postado.
 [2026-11-29 17:56:20] sem santo do dia para hoje (2026-11-29) — nada postado.
+[2026-12-01 00:14:31] AVISO 2026-12-01: checagem 'ja no ar' falhou (RuntimeError('GET 17841401526820437/media -> 400: {"error":{"message":"Error validating access token: The session has been invalidated because the use) NAO posto (nao arriscar duplicata).
