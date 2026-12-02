@@ -143,6 +143,15 @@ CAL = {
     "2026-12-13": (["d13_capa.png", "d13_s2.png", "d13_s3.png", "d13_s4.png"], "lote-dezembro-b", "## ADVENTO CARROSSEL GAUDETE"),
     "2026-12-15": (["d15_capa.png", "d15_s2.png", "d15_s3.png", "d15_s4.png"], "lote-dezembro-b", "## NOITE ESCURA CARROSSEL"),
     "2026-12-14": (["joao_v_capa.png","joao_v_s2.png","joao_v_s3.png","joao_v_s4.png","joao_v_s5.png","joao_v_s6.png"], "lote-santo-joao-cruz", "## SANTO VIDA"),
+    "2026-12-16": (["nat16_reel.mp4"], "lote-novena-natal", "## PREPARE DIA 1 HORA E LUGAR"),  # REEL Prepare o coracao
+    "2026-12-17": (["nat17_capa.png", "nat17_s2.png", "nat17_s3.png", "nat17_s4.png"], "lote-novena-natal", "## PREPARE DIA 2 PRIMEIRO MINUTO"),  # CARROSSEL Prepare o coracao
+    "2026-12-18": (["nat18_reel.mp4"], "lote-novena-natal", "## PREPARE DIA 3 DISTRACAO"),  # REEL Prepare o coracao
+    "2026-12-19": (["nat19_capa.png", "nat19_s2.png", "nat19_s3.png", "nat19_s4.png"], "lote-novena-natal", "## PREPARE DIA 4 PALAVRA DO DIA"),  # CARROSSEL Prepare o coracao
+    "2026-12-20": (["nat20_reel.mp4"], "lote-novena-natal", "## PREPARE DIA 5 SEM SENTIR NADA"),  # REEL Prepare o coracao
+    "2026-12-21": (["nat21_capa.png", "nat21_s2.png", "nat21_s3.png", "nat21_s4.png"], "lote-novena-natal", "## PREPARE DIA 6 CORPO"),  # CARROSSEL Prepare o coracao
+    "2026-12-22": (["nat22_reel.mp4"], "lote-novena-natal", "## PREPARE DIA 7 MAGNIFICAT"),  # REEL Prepare o coracao
+    "2026-12-23": (["nat23_capa.png", "nat23_s2.png", "nat23_s3.png", "nat23_s4.png"], "lote-novena-natal", "## PREPARE DIA 8 O QUE INCOMODA"),  # CARROSSEL Prepare o coracao
+    "2026-12-24": (["nat24_reel.mp4"], "lote-novena-natal", "## PREPARE DIA 9 DIA 26"),  # REEL Prepare o coracao
     # ===== EXTRA feeds 29-30/07 (dias que estavam sem feed) =====
     "2026-07-29": (["06_jesus-eu-confio-em-vos.mp4"], "lote-reels-fundos", "REEL 06"),  # REEL (substitui card avulso)
     "2026-07-30": (["07_em-tuas-maos-pai.mp4"], "lote-reels-fundos", "REEL 07"),  # REEL (substitui card avulso)
