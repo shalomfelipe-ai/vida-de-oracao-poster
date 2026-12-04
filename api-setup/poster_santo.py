@@ -82,6 +82,36 @@ CAL_SANTO = {
         "feed_secao": "## FRASE 6 TERESINHA NOITE LUMINOSA NATAL",
         "story": "frase06_teresinha_noite_luminosa_natal_story.png", "story_lote": "lote-frases-semanal-2511",
     },
+    "2026-12-17": {
+        "feed": ["frase01_teresinha_brinquedinho_menino_jesus_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
+        "feed_secao": "## FRASE 1 TERESINHA BRINQUEDINHO MENINO JESUS",
+        "story": "frase01_teresinha_brinquedinho_menino_jesus_story.png", "story_lote": "lote-frases-semanal-0212",
+    },
+    "2026-12-19": {
+        "feed": ["frase02_edith_amor_de_cristo_natal_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
+        "feed_secao": "## FRASE 2 EDITH AMOR DE CRISTO NATAL",
+        "story": "frase02_edith_amor_de_cristo_natal_story.png", "story_lote": "lote-frases-semanal-0212",
+    },
+    "2026-12-20": {
+        "feed": ["frase03_teresa_sao_jose_mestre_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
+        "feed_secao": "## FRASE 3 TERESA SAO JOSE MESTRE",
+        "story": "frase03_teresa_sao_jose_mestre_story.png", "story_lote": "lote-frases-semanal-0212",
+    },
+    "2026-12-22": {
+        "feed": ["frase04_teresa_presepio_de_belem_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
+        "feed_secao": "## FRASE 4 TERESA PRESEPIO DE BELEM",
+        "story": "frase04_teresa_presepio_de_belem_story.png", "story_lote": "lote-frases-semanal-0212",
+    },
+    "2026-12-24": {
+        "feed": ["frase05_joao_cruz_pasmo_da_mae_nascimento_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
+        "feed_secao": "## FRASE 5 JOAO CRUZ PASMO DA MAE NASCIMENTO",
+        "story": "frase05_joao_cruz_pasmo_da_mae_nascimento_story.png", "story_lote": "lote-frases-semanal-0212",
+    },
+    "2026-12-25": {
+        "feed": ["frase06_teresa_nasce_hoje_na_lapa_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
+        "feed_secao": "## FRASE 6 TERESA NASCE HOJE NA LAPA",
+        "story": "frase06_teresa_nasce_hoje_na_lapa_story.png", "story_lote": "lote-frases-semanal-0212",
+    },
     "2026-11-20": {
         "feed": ["frase02_teresa_conduzir_ao_amor_escrita.mp4"], "feed_lote": "lote-frases-semanal-1111",
         "feed_secao": "## FRASE TERESA CONDUZIR AO AMOR",
