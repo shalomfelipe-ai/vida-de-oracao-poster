@@ -560,6 +560,18 @@ def publish_story(ig_id, img_path, secrets):
     return _post(f"{ig_id}/media_publish", {"creation_id": cid}, token).get("id")
 
 
+def _rotulo(cfg):
+    """Nome da peca no alerta do Telegram (Felipe 04/12: frase nao e santo)."""
+    lote = (cfg.get("feed_lote") or cfg.get("story_lote") or "").lower()
+    if "lote-santo" in lote:
+        return "Santo"
+    if "frase" in lote:
+        return "Frase da semana"
+    if "livro-advento" in lote:
+        return "Livro do Advento"
+    return "Peca extra"
+
+
 def main1():
     hoje = datetime.date.today().strftime("%Y-%m-%d")
     if hoje not in CAL_SANTO:
@@ -574,7 +586,7 @@ def main1():
         feeds = feed_hoje_ids_brt(secrets["IG_USER_ID"], secrets["ACCESS_TOKEN"], hoje)
     except Exception as e:
         registrar(f"AVISO {hoje}: checagem 'ja no ar' falhou ({repr(e)[:150]}) NAO posto (nao arriscar duplicata).")
-        _alerta_falha(f"Santo {hoje} (checagem)", e)
+        _alerta_falha(f"{_rotulo(cfg)} {hoje} (checagem)", e)
         return
     # Se ja ha feed de MANHA (hora < 11 BRT), o santo ja saiu (PC ou nuvem): nao republica.
     _v2 = state.get(f"{hoje}-feed2")
@@ -606,10 +618,10 @@ def main1():
                 state[feed_key] = {"quando": now(), "media_id": mid}
                 _save_state(STATE, state)
                 registrar(f"OK {hoje}: feed do santo publicado media_id={mid}")
-                _alerta_ok(f"Santo {hoje} (feed)", mid)
+                _alerta_ok(f"{_rotulo(cfg)} {hoje} (feed)", mid)
             except Exception as e:
                 registrar(f"ERRO {hoje} (feed): {repr(e)[:300]}")
-                _alerta_falha(f"Santo {hoje} (feed)", e)
+                _alerta_falha(f"{_rotulo(cfg)} {hoje} (feed)", e)
 
     # ---------- STORY ----------
     nome = cfg.get("story")
@@ -632,10 +644,10 @@ def main1():
         state[story_key] = {"quando": now(), "media_id": mid}
         _save_state(STATE, state)
         registrar(f"OK {hoje}: story do santo publicado ({nome}) media_id={mid}")
-        _alerta_ok(f"Santo {hoje} (story)", mid)
+        _alerta_ok(f"{_rotulo(cfg)} {hoje} (story)", mid)
     except Exception as e:
         registrar(f"ERRO {hoje} (story): {repr(e)[:300]}")
-        _alerta_falha(f"Santo {hoje} (story)", e)
+        _alerta_falha(f"{_rotulo(cfg)} {hoje} (story)", e)
 
 
 def main2():
@@ -664,7 +676,7 @@ def main2():
         feeds = feed_hoje_ids_brt(secrets["IG_USER_ID"], secrets["ACCESS_TOKEN"], hoje)
     except Exception as e:
         registrar(f"AVISO {hoje}: checagem 2a peca falhou ({repr(e)[:150]}) NAO posto.")
-        _alerta_falha(f"Santo {hoje} 2a (checagem)", e)
+        _alerta_falha(f"{_rotulo(cfg)} {hoje} 2a (checagem)", e)
         return
     v2 = state.get(fk)
     nossos = {v1.get("media_id"), v2.get("media_id") if isinstance(v2, dict) else None}
@@ -690,10 +702,10 @@ def main2():
                 state[fk] = {"quando": now(), "media_id": mid}
                 _save_state(STATE, state)
                 registrar(f"OK {hoje}: feed 2 do santo publicado media_id={mid}")
-                _alerta_ok(f"Santo {hoje} (feed 2)", mid)
+                _alerta_ok(f"{_rotulo(cfg)} {hoje} (feed 2)", mid)
             except Exception as e:
                 registrar(f"ERRO {hoje} (feed 2): {repr(e)[:300]}")
-                _alerta_falha(f"Santo {hoje} (feed 2)", e)
+                _alerta_falha(f"{_rotulo(cfg)} {hoje} (feed 2)", e)
     nome = cfg.get("story")
     if nome and sk not in state:
         v1s = state.get(f"{hoje}-story")
@@ -713,10 +725,10 @@ def main2():
             state[sk] = {"quando": now(), "media_id": mid}
             _save_state(STATE, state)
             registrar(f"OK {hoje}: story 2 do santo publicado ({nome}) media_id={mid}")
-            _alerta_ok(f"Santo {hoje} (story 2)", mid)
+            _alerta_ok(f"{_rotulo(cfg)} {hoje} (story 2)", mid)
         except Exception as e:
             registrar(f"ERRO {hoje} (story 2): {repr(e)[:300]}")
-            _alerta_falha(f"Santo {hoje} (story 2)", e)
+            _alerta_falha(f"{_rotulo(cfg)} {hoje} (story 2)", e)
 
 
 def main():
