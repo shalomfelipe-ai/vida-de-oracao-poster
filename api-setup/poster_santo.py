@@ -564,12 +564,18 @@ def _rotulo(cfg):
     """Nome da peca no alerta do Telegram (Felipe 04/12: frase nao e santo)."""
     lote = (cfg.get("feed_lote") or cfg.get("story_lote") or "").lower()
     if "lote-santo" in lote:
-        return "Santo"
-    if "frase" in lote:
-        return "Frase da semana"
-    if "livro-advento" in lote:
-        return "Livro do Advento"
-    return "Peca extra"
+        tipo = "Santo"
+    elif "frase" in lote:
+        tipo = "Frase da semana"
+    elif "livro-advento" in lote:
+        tipo = "Livro do Advento"
+    else:
+        tipo = "Peca extra"
+    # Felipe 04/12: o aviso tem que dizer O QUE foi postado (nome da peca).
+    arq = (cfg.get("feed") or [None])[0] or cfg.get("story") or ""
+    nome = re.sub(r"\.(png|jpg|mp4)$", "", str(arq))
+    nome = re.sub(r"_(escrita|card|story|story_video|reel)$", "", nome).replace("_", " ").strip()
+    return f"{tipo} ({nome})" if nome else tipo
 
 
 def main1():

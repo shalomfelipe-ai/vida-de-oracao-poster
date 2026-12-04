@@ -381,7 +381,7 @@ def main():
         mid = publish_story(secrets["IG_USER_ID"], str(img), secrets)
         marcar(chave, mid)
         registrar(f"OK {chave}: story publicado ({nome}) media_id={mid}")
-        _alerta_ok(f"Story {chave}", mid)
+        _alerta_ok(f"Story {chave} ({Path(nome).stem})", mid)
     except Exception as e:
         registrar(f"ERRO {chave}: {repr(e)[:300]}")
         _alerta_falha(f"Story {chave}", e)
