@@ -405,3 +405,7 @@
 [2026-12-06 17:57:23] checagem 'ja no ar' (ids) tentativa 2/3 falhou (RuntimeError('GET 17841401526820437/stories -> 400: {"error":{"message":"Error validating access token: The session has )
 [2026-12-06 17:57:29] checagem 'ja no ar' (ids) tentativa 3/3 falhou (RuntimeError('GET 17841401526820437/stories -> 400: {"error":{"message":"Error validating access token: The session has )
 [2026-12-06 17:57:29] AVISO 2026-12-06-manha: checagem 'ja no ar' falhou (RuntimeError('GET 17841401526820437/stories -> 400: {"error":{"message":"Error validating access token: The session has been invalidated because the u) NAO posto para nao arriscar duplicata.
+[2026-12-06 23:05:43] checagem 'ja no ar' (ids) tentativa 1/3 falhou (RuntimeError('GET 17841401526820437/stories -> 400: {"error":{"message":"Error validating access token: The session has )
+[2026-12-06 23:05:49] checagem 'ja no ar' (ids) tentativa 2/3 falhou (RuntimeError('GET 17841401526820437/stories -> 400: {"error":{"message":"Error validating access token: The session has )
+[2026-12-06 23:05:55] checagem 'ja no ar' (ids) tentativa 3/3 falhou (RuntimeError('GET 17841401526820437/stories -> 400: {"error":{"message":"Error validating access token: The session has )
+[2026-12-06 23:05:55] AVISO 2026-12-06-tarde: checagem 'ja no ar' falhou (RuntimeError('GET 17841401526820437/stories -> 400: {"error":{"message":"Error validating access token: The session has been invalidated because the u) NAO posto para nao arriscar duplicata.
