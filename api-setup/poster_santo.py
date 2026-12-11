@@ -107,6 +107,21 @@ CAL_SANTO = {
         "feed_secao": "## SAO PEDRO CANISIO",
         "story": "canisio_story.png", "story_lote": "lote-santo-pedro-canisio",
     },
+    "2026-12-26": {
+        "feed": ["estevao_card.png"], "feed_lote": "lote-santo-estevao",
+        "feed_secao": "## SANTO ESTEVAO",
+        "story": "estevao_story.png", "story_lote": "lote-santo-estevao",
+    },
+    "2026-12-27": {
+        "feed": ["sagrada_card.png"], "feed_lote": "lote-santo-sagrada-familia",
+        "feed_secao": "## SAGRADA FAMILIA",
+        "story": "sagrada_story.png", "story_lote": "lote-santo-sagrada-familia",
+    },
+    "2026-12-28": {
+        "feed": ["inocentes_card.png"], "feed_lote": "lote-santo-inocentes",
+        "feed_secao": "## SANTOS INOCENTES",
+        "story": "inocentes_story.png", "story_lote": "lote-santo-inocentes",
+    },
     "2026-12-22": {
         "feed": ["frase04_teresa_presepio_de_belem_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
         "feed_secao": "## FRASE 4 TERESA PRESEPIO DE BELEM",

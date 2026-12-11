@@ -10,8 +10,6 @@ Entre 1555 e 1558 ele escreveu três catecismos, um para cada nível de instruç
 
 Numa catequese sobre ele, Bento XVI lembra que São Pedro Canísio dizia que quem busca a perfeição não deixa de fazer oração mental todo dia. Olha que interessante: ele não falava de alguém com a agenda vazia, era reitor de universidade, esteve no Concílio de Trento, passou a vida viajando e ensinando. A gente costuma achar que a oração em silêncio é coisa de quem tem mais tempo do que nós, ele é um bom exemplo do contrário.
 
-Você já conhecia São Pedro Canísio?
-
 São Pedro Canísio, roga por nós.
 
 #SaoPedroCanisio #DoutoresDaIgreja #OracaoMental #Catecismo #Jesuitas #VidaDeOracao #SantoDoDia #Advento #Oracao #SantosDaIgreja #Catolicos
