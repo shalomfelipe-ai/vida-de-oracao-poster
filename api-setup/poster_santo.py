@@ -32,6 +32,11 @@ except Exception:
 
 # data -> dict(feed=[arquivos], feed_lote, feed_secao, story=arquivo|None, story_lote)
 CAL_SANTO = {
+    "2027-01-10": {
+        "feed": ["teresinha_neve_reel.mp4"], "feed_lote": "lote-santo-teresinha-neve",
+        "feed_secao": "## FEED",
+        "story": None, "story_lote": "lote-santo-teresinha-neve",
+    },
     "2026-12-01": {
         "feed": ["frase03_teresa_convida_a_todos_escrita.mp4"], "feed_lote": "lote-frases-semanal-1811",
         "feed_secao": "## FRASE TERESA CONVIDA A TODOS",
@@ -96,6 +101,11 @@ CAL_SANTO = {
         "feed": ["frase03_teresa_sao_jose_mestre_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
         "feed_secao": "## FRASE 3 TERESA SAO JOSE MESTRE",
         "story": "frase03_teresa_sao_jose_mestre_story.png", "story_lote": "lote-frases-semanal-0212",
+    },
+    "2026-12-21": {
+        "feed": ["canisio_card.png"], "feed_lote": "lote-santo-pedro-canisio",
+        "feed_secao": "## SAO PEDRO CANISIO",
+        "story": "canisio_story.png", "story_lote": "lote-santo-pedro-canisio",
     },
     "2026-12-22": {
         "feed": ["frase04_teresa_presepio_de_belem_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
