@@ -438,3 +438,4 @@
 [2026-12-11 07:38:55] checagem 'ja no ar' (ids) tentativa 2/3 falhou (RuntimeError('GET 17841401526820437/stories -> 400: {"error":{"message":"Error validating access token: The session has )
 [2026-12-11 07:39:01] checagem 'ja no ar' (ids) tentativa 3/3 falhou (RuntimeError('GET 17841401526820437/stories -> 400: {"error":{"message":"Error validating access token: The session has )
 [2026-12-11 07:39:01] AVISO 2026-12-11-tarde: checagem 'ja no ar' falhou (RuntimeError('GET 17841401526820437/stories -> 400: {"error":{"message":"Error validating access token: The session has been invalidated because the u) NAO posto para nao arriscar duplicata.
+[2026-12-12 03:10:45] 2026-12-12-manha: sem story neste slot — nada postado.
