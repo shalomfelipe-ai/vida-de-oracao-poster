@@ -320,3 +320,93 @@ Que tal combinar de dormir mais cedo na véspera, pra o horário de rezar caber 
 
 ---
 
+---
+
+## 16/12 CLIPE CASTELO SAIR FACIL
+**Clipe:** lote-clipes-youtube\c23_castelo-sair-facil.mp4
+**Título na tela:** Sair do castelo é fácil?
+**Legenda:**
+Durante mais de um mês eu deixei uma pergunta nos Stories sobre o que faz a gente sair do castelo interior. Muita gente respondeu, muita gente falou do pecado mortal, e muita gente escreveu que é só querer sair.
+
+Só que as realidades espirituais não são tão simples como a gente pensa. Para Santa Teresa, a alma é o castelo e a porta de entrada é a oração: estar no castelo é ir entrando mais fundo em si mesmo, com os olhos voltados para o Senhor, que habita no centro.
+
+E se, só por uma vez, a gente separasse quinze minutos de hoje só para olhar para Ele ali dentro? Pode ser no carro parado, antes de dormir, num banco de capela.
+
+#vidadeoração #castelointerior #santateresadeávila #oraçãomental #espiritualidadecatólica #católico
+
+---
+
+## 18/12 CLIPE CASTELO UM DIA SEM REZAR
+**Clipe:** lote-clipes-youtube\c24_castelo-um-dia-sem-rezar.mp4
+**Título na tela:** Um dia sem rezar tira a gente do castelo?
+**Legenda:**
+Faltou a oração hoje. Será que a gente saiu do castelo? A resposta curta é que um dia sem rezar, por si só, não é pecado mortal nem prova de que a gente perdeu a graça, e eu queria explicar por quê.
+
+Um dia sem rezar não é o que tira a gente do castelo, mas rezar todo dia nos mantém lá dentro e faz a gente entrar cada vez mais. Santa Teresa chama a oração de porta do castelo e insiste na perseverança, e por isso a constância importa tanto. Se alguma falta mais séria pesa na consciência, a conversa é com um padre, na confissão.
+
+Se fizer sentido pra você, vale olhar para essa constância como um convite: uns trinta minutos por dia, no mesmo horário, e quem sabe chegar a uma hora, aos poucos.
+
+#vidadeoração #castelointerior #oraçãomental #constância #espiritualidadecatólica #católico
+
+---
+
+## 19/12 CLIPE CASTELO PECADO MORTAL
+**Clipe:** lote-clipes-youtube\c25_castelo-pecado-mortal.mp4
+**Título na tela:** E o pecado mortal, tira do castelo?
+**Legenda:**
+É como entrar no chuveiro com uma capa de chuva: a água cai, mas a pessoa não se lava direito. A imagem ajuda a pensar na dureza do coração, mas o pecado mortal é mais sério ainda. Perguntaram: e o pecado mortal, Felipe, tira do castelo? Quando há matéria grave, pleno conhecimento e consentimento deliberado, ele rompe a caridade e priva da graça santificante, como ensina o Catecismo.
+
+Santa Teresa descreve a alma em pecado mortal como escurecida, com o Sol ainda no centro do castelo, mas como se não estivesse. A luz continua ali, e Deus continua sustentando a existência da pessoa e chamando por ela, só que a alma já não percebe esse brilho.
+
+Se a gente tem consciência de um pecado assim, o caminho que a Igreja indica é a contrição e a confissão. Quem sabe, nesta semana, valha uma conversa com um padre ou com quem nos acompanha na vida espiritual sobre o que anda cobrindo a nossa luz.
+
+#vidadeoração #castelointerior #santateresadeávila #confissão #catecismo #católico
+
+---
+
+## 21/12 CLIPE CASTELO DEPOIS DO PECADO
+**Clipe:** lote-clipes-youtube\c26_castelo-depois-do-pecado.mp4
+**Título na tela:** Depois do pecado mortal, o que fazer?
+**Legenda:**
+Quando a gente tem consciência de ter cometido um pecado mortal, o que fazer? A Igreja ensina a procurar a confissão o quanto antes, para voltar à vida na graça. O ato de contrição ajuda muito nesse meio tempo, e a contrição perfeita, nascida do amor a Deus acima de todas as coisas, traz junto o propósito firme de se confessar assim que for possível. Ela não substitui o sacramento.
+
+E tem um detalhe que consola: Deus não abandona quem pecou. Ele continua sustentando a pessoa na existência e chamando de volta, porque ama e quer essa pessoa de volta, e sempre dá para voltar.
+
+Santa Teresa recomenda que ninguém abandone a oração, mesmo vivendo mal, porque a oração pode levar à emenda e à volta a Deus. Rezar não faz as vezes da confissão, mas abre o caminho até ela.
+
+Uma ideia, se você quiser: marcar a confissão ainda esta semana e, até lá, manter a oração de todos os dias, nem que sejam quinze minutos.
+
+#vidadeoração #confissão #castelointerior #misericórdia #santateresadeávila #católico
+
+---
+
+## 22/12 CLIPE CASTELO PLANTA E ARVORE
+**Clipe:** lote-clipes-youtube\c27_castelo-planta-arvore.mp4
+**Título na tela:** Nossa oração é uma plantinha ou uma árvore?
+**Legenda:**
+A vida de oração se parece com uma planta, algo orgânico. Se a gente não magoar a planta um dia, ela não vai morrer. Mas se a gente deixar a planta na sombra e sem água durante uma semana, ela acaba morrendo.
+
+O tamanho da planta muda o efeito. Quando a vida espiritual é uma sementinha, porque a pessoa acabou de começar, deixar a plantinha sem sol dois ou três dias faz muita diferença, e ela mirra com mais facilidade. Quando a oração já criou raízes fundas, como numa árvore, um dia ou dois sem regar não a matam. Mesmo assim, Santa Teresa insiste na perseverança, porque a árvore também precisa de água, e ninguém chega a um ponto em que possa largar a oração.
+
+Pensa se não valeria a pena, nesta semana, marcar um horário fixo, quinze minutos que seja, para a plantinha pegar sol todo dia, e ir esticando para meia hora e, quem sabe, até uma hora.
+
+#vidadeoração #oraçãomental #perseverança #espiritualidadecatólica #santateresadeávila #católico
+
+---
+
+## 27/12 CLIPE CASTELO ENTRAR MAIS FUNDO
+**Clipe:** lote-clipes-youtube\c28_castelo-entrar-mais-fundo.mp4
+**Título na tela:** Entrar mais fundo no castelo
+**Legenda:**
+Espero que esse vídeo tenha ajudado, principalmente quem se angustia com um dia sem oração. A gente não perde o castelo tão facilmente quanto acha que perde, e isso pode animar o nosso coração.
+
+Esse conforto vale para as faltas do dia a dia. Para o pecado mortal, que é coisa séria, existe a confissão, e Deus continua chamando a pessoa de volta.
+
+Eu queria que a gente usasse essa confiança para se apaixonar mais pela misericórdia de Deus e ir querendo cada vez mais entrar, ficando mais perto do centro do castelo, com o coração apaixonado e consciente da presença de Deus na nossa vida.
+
+Se der, tenta reservar uma hora de oração em algum dia desta semana, só para ficar lá dentro com Ele.
+
+Deus abençoe.
+
+#vidadeoração #castelointerior #misericórdia #oraçãomental #espiritualidadecatólica #católico
+
