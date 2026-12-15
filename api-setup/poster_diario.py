@@ -152,6 +152,12 @@ CAL = {
     "2026-12-22": (["nat22_reel.mp4"], "lote-novena-natal", "## PREPARE DIA 7 MAGNIFICAT"),  # REEL Prepare o coracao
     "2026-12-23": (["nat23_capa.png", "nat23_s2.png", "nat23_s3.png", "nat23_s4.png"], "lote-novena-natal", "## PREPARE DIA 8 O QUE INCOMODA"),  # CARROSSEL Prepare o coracao
     "2026-12-24": (["nat24_reel.mp4"], "lote-novena-natal", "## PREPARE DIA 9 DIA 26"),  # REEL Prepare o coracao
+    # ===== Natal 25 a 30/12 (feed aprovado pelo Felipe em 15/12; 28 e 31 aguardam OK) =====
+    "2026-12-25": (["d25_capa.png", "d25_s2.png", "d25_s3.png", "d25_s4.png"], "lote-natal-oitava", "## NATAL TERESINHA CARROSSEL"),
+    "2026-12-26": (["d26_card.png"], "lote-natal-oitava", "## DEPOIS DA GRACA CARD"),
+    "2026-12-27": (["d27_capa.png", "d27_s2.png", "d27_s3.png", "d27_s4.png"], "lote-natal-oitava", "## FILHOS PEQUENOS CARROSSEL"),
+    "2026-12-29": (["d29_post.png"], "lote-natal-oitava", "## BALANCO DO ANO INFOGRAFICO"),
+    "2026-12-30": (["d30_card.png"], "lote-natal-oitava", "## DETERMINADA DETERMINACAO CARD"),
     # ===== EXTRA feeds 29-30/07 (dias que estavam sem feed) =====
     "2026-07-29": (["06_jesus-eu-confio-em-vos.mp4"], "lote-reels-fundos", "REEL 06"),  # REEL (substitui card avulso)
     "2026-07-30": (["07_em-tuas-maos-pai.mp4"], "lote-reels-fundos", "REEL 07"),  # REEL (substitui card avulso)
