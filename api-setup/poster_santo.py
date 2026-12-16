@@ -127,6 +127,11 @@ CAL_SANTO = {
         "feed_secao": "## FRASE 4 TERESA PRESEPIO DE BELEM",
         "story": "frase04_teresa_presepio_de_belem_story.png", "story_lote": "lote-frases-semanal-0212",
     },
+    "2026-12-23": {
+        "feed": ["t23_card.png"], "feed_lote": "lote-teresa-natal-2312",
+        "feed_secao": "## TERESA POESIA DE NATAL",
+        "story": "t23_story.png", "story_lote": "lote-teresa-natal-2312",
+    },
     "2026-12-24": {
         "feed": ["frase05_joao_cruz_pasmo_da_mae_nascimento_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
         "feed_secao": "## FRASE 5 JOAO CRUZ PASMO DA MAE NASCIMENTO",
