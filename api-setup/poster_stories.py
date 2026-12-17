@@ -15,7 +15,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 INSTA = HERE.parent
 sys.path.insert(0, str(HERE))
-from postar_instagram_api import container_com_fallback, _post, wait_ready, load_secrets, stories_hoje_brt, stories_hoje_ids_brt  # noqa
+from postar_instagram_api import container_com_fallback, _get, _post, wait_ready, load_secrets, stories_hoje_brt, stories_hoje_ids_brt  # noqa
 from postar_instagram_api import host_github, hosts_chain, _erro_de_download  # noqa  (story em video)
 try:
     from poster_santo import CAL_SANTO_DATES, santo_story_ids_hoje  # santo do dia = peca EXTRA
@@ -337,6 +337,81 @@ def _stories_ids_hoje_com_retry(ig_id, token, tentativas=3, espera=6):
     raise ultimo
 
 
+def _ids_nossos_conhecidos(chave):
+    """Ids que ESTA maquina publicou em outros slots/pecas (anuncio das Moradas, santo, outro slot):
+    sao stories nossos, mas nao sao a arte deste slot."""
+    ids = set()
+    for arq in ("stories_posted.json", "posted_reel_extra.json", "posted_santo.json"):
+        try:
+            d = json.loads((HERE / arq).read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for k, v in d.items():
+            if isinstance(v, dict) and not (arq == "stories_posted.json" and k == chave):
+                ids.add(str(v.get("media_id")))
+    return ids
+
+
+def _duracao_mp4(b):
+    """Duracao em segundos lida do cabecalho mvhd (sem ffmpeg)."""
+    i = b.find(b"mvhd")
+    if i < 0:
+        raise ValueError("mp4 sem mvhd")
+    if b[i + 4] == 1:
+        esc, dur = int.from_bytes(b[i + 24:i + 28], "big"), int.from_bytes(b[i + 28:i + 36], "big")
+    else:
+        esc, dur = int.from_bytes(b[i + 16:i + 20], "big"), int.from_bytes(b[i + 20:i + 24], "big")
+    return dur / esc
+
+
+def _diferenca_imagens(a, b):
+    """Diferenca media (0 a 255) entre duas imagens reduzidas a 32x32 em cinza."""
+    import io
+    from PIL import Image
+    pa, pb = [list(Image.open(io.BytesIO(x)).convert("L").resize((32, 32)).tobytes()) for x in (a, b)]
+    return sum(abs(x - y) for x, y in zip(pa, pb)) / len(pa)
+
+
+def _eh_outra_arte(story, img):
+    """True SO quando da pra provar que o story no ar e outra peca (Felipe 17/12: reposts dele e
+    anuncios bloqueavam a fila). Na duvida devolve False = trata como nossa arte e nao posta."""
+    tipo = story.get("media_type")
+    video = str(img).lower().endswith(".mp4")
+    if tipo not in ("IMAGE", "VIDEO"):
+        return False
+    if (tipo == "VIDEO") != video:
+        return True
+    try:
+        import requests
+        r = requests.get(story["media_url"], timeout=60)
+        r.raise_for_status()
+        nosso = Path(img).read_bytes()
+        if video:
+            return abs(_duracao_mp4(r.content) - _duracao_mp4(nosso)) > 2
+        return _diferenca_imagens(r.content, nosso) > 12
+    except Exception as e:
+        print(f"  nao deu pra comparar o story {story.get('id')}: {repr(e)[:120]}")
+        return False
+
+
+def _arte_ja_no_ar(secrets, hoje, slot, chave, img, ignorar):
+    """A arte DESTE slot ja esta no ar (PC, nuvem ou manual)? Outros stories nao contam."""
+    ig, token = secrets["IG_USER_ID"], secrets["ACCESS_TOKEN"]
+    ignorar = {str(i) for i in ignorar} | _ids_nossos_conhecidos(chave)
+    cand = [str(mid) for (mid, t) in _stories_ids_hoje_com_retry(ig, token)
+            if t.strftime("%Y-%m-%d") == hoje and str(mid) not in ignorar
+            and ((t.hour < 14) if slot == "manha" else (t.hour >= 14))]
+    if not cand:
+        return False
+    try:
+        d = _get(f"{ig}/stories", {"fields": "id,media_type,media_url"}, token)
+        info = {str(m["id"]): m for m in d.get("data", [])}
+    except Exception as e:
+        print(f"  sem detalhes dos stories: {repr(e)[:120]}")
+        info = {}
+    return any(not _eh_outra_arte(info.get(mid, {}), img) for mid in cand)
+
+
 def main():
     slot = (sys.argv[1] if len(sys.argv) > 1 else "").lower()
     if slot not in ("manha", "tarde"):
@@ -355,16 +430,18 @@ def main():
     if ja_postado(chave):
         registrar(f"{chave} ja foi postado — pulando.")
         return
-    # BACKUP NA NUVEM: se ja ha story do slot no ar hoje, nao duplica.
+    img = (INSTA / nome) if "/" in nome else (INSTA / lote / nome)
+    if not img.exists():
+        registrar(f"ERRO {chave}: imagem faltando: {img}")
+        return
+    # BACKUP NA NUVEM: se a ARTE do slot ja esta no ar hoje, nao duplica.
     # manha = qualquer story de hoje antes das 14h BRT; tarde = das 14h em diante.
     try:
         secrets = load_secrets()
         # Nos dias com santo do dia, o story do santo (postado cedo) NAO pode bloquear
         # o story regular da manha: desconsideramos o id dele na checagem "ja no ar".
         _santo_sid = santo_story_ids_hoje(hoje) if hoje in CAL_SANTO_DATES else []
-        de_hoje = [t for (mid, t) in _stories_ids_hoje_com_retry(secrets["IG_USER_ID"], secrets["ACCESS_TOKEN"])
-                   if t.strftime("%Y-%m-%d") == hoje and mid not in _santo_sid]
-        ja = any(t.hour < 14 for t in de_hoje) if slot == "manha" else any(t.hour >= 14 for t in de_hoje)
+        ja = _arte_ja_no_ar(secrets, hoje, slot, chave, img, _santo_sid)
         if ja:
             marcar(chave, "ja-no-ar (PC ou manual)")
             registrar(f"{chave}: story do slot ja esta no ar backup nao precisou agir.")
@@ -372,10 +449,6 @@ def main():
     except Exception as e:
         registrar(f"AVISO {chave}: checagem 'ja no ar' falhou ({repr(e)[:150]}) NAO posto para nao arriscar duplicata.")
         _alerta_falha(f"Story {chave} (checagem)", e)
-        return
-    img = (INSTA / nome) if "/" in nome else (INSTA / lote / nome)
-    if not img.exists():
-        registrar(f"ERRO {chave}: imagem faltando: {img}")
         return
     try:
         mid = publish_story(secrets["IG_USER_ID"], str(img), secrets)
