@@ -138,9 +138,9 @@ CAL_SANTO = {
         "story": "frase05_joao_cruz_pasmo_da_mae_nascimento_story.png", "story_lote": "lote-frases-semanal-0212",
     },
     "2026-12-25": {
-        "feed": ["frase06_teresa_nasce_hoje_na_lapa_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
-        "feed_secao": "## FRASE 6 TERESA NASCE HOJE NA LAPA",
-        "story": "frase06_teresa_nasce_hoje_na_lapa_story.png", "story_lote": "lote-frases-semanal-0212",
+        "feed": ["pastores_velais_escrita.mp4"], "feed_lote": "lote-pastores-natal-2512",
+        "feed_secao": "## REEL POEMA PASTORES VELAIS",
+        "story": "pastores_velais_story.mp4", "story_lote": "lote-pastores-natal-2512",
     },
     "2026-11-20": {
         "feed": ["frase02_teresa_conduzir_ao_amor_escrita.mp4"], "feed_lote": "lote-frases-semanal-1111",
@@ -427,9 +427,49 @@ CAL_SANTO = {
         "feed_secao": "",
         "story": "livro_s19_11.png", "story_lote": "lote-livro-advento",
     },
+    "2026-12-29": {
+        "feed": ["frase04_joao_cruz_amante_semelhante_escrita.mp4"], "feed_lote": "lote-frases-natal-1812",
+        "feed_secao": "## FRASE 4 JOAO CRUZ SEMELHANTE",
+        "story": "frase04_joao_cruz_amante_semelhante_story.mp4", "story_lote": "lote-frases-natal-1812",
+    },
+    "2026-12-30": {
+        "feed": ["frase05_teresinha_nascer_mais_pobre_escrita.mp4"], "feed_lote": "lote-frases-natal-1812",
+        "feed_secao": "## FRASE 5 TERESINHA POBRE",
+        "story": "frase05_teresinha_nascer_mais_pobre_story.mp4", "story_lote": "lote-frases-natal-1812",
+    },
+    "2026-12-31": {
+        "feed": ["frase06_teresa_nao_ha_que_temer_escrita.mp4"], "feed_lote": "lote-frases-natal-1812",
+        "feed_secao": "## FRASE 6 TERESA SEM TEMER",
+        "story": "frase06_teresa_nao_ha_que_temer_story.mp4", "story_lote": "lote-frases-natal-1812",
+    },
+    "2027-01-01": {
+        "feed": ["frase07_joao_cruz_ja_tinha_mae_escrita.mp4"], "feed_lote": "lote-frases-natal-1812",
+        "feed_secao": "## FRASE 7 JOAO CRUZ MAE",
+        "story": "frase07_joao_cruz_ja_tinha_mae_story.mp4", "story_lote": "lote-frases-natal-1812",
+    },
 }
 # SEGUNDA peca do mesmo dia (data -> mesmo formato de CAL_SANTO). Postada logo depois da primeira.
 CAL_SANTO_2 = {
+    "2026-12-25": {
+        "feed": ["frase06_teresa_nasce_hoje_na_lapa_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
+        "feed_secao": "## FRASE 6 TERESA NASCE HOJE NA LAPA",
+        "story": "frase06_teresa_nasce_hoje_na_lapa_story.png", "story_lote": "lote-frases-semanal-0212",
+    },
+    "2026-12-26": {
+        "feed": ["frase01_teresinha_menino_jesus_sim_desde_o_berco_escrita.mp4"], "feed_lote": "lote-frases-natal-1812",
+        "feed_secao": "## FRASE 1 TERESINHA BERCO",
+        "story": "frase01_teresinha_menino_jesus_sim_desde_o_berco_story.mp4", "story_lote": "lote-frases-natal-1812",
+    },
+    "2026-12-27": {
+        "feed": ["frase02_teresa_ames_o_amigo_que_tirita_escrita.mp4"], "feed_lote": "lote-frases-natal-1812",
+        "feed_secao": "## FRASE 2 TERESA AMIGO TREMENDO",
+        "story": "frase02_teresa_ames_o_amigo_que_tirita_story.mp4", "story_lote": "lote-frases-natal-1812",
+    },
+    "2026-12-28": {
+        "feed": ["frase03_teresinha_fazer_sorrir_o_menino_escrita.mp4"], "feed_lote": "lote-frases-natal-1812",
+        "feed_secao": "## FRASE 3 TERESINHA SORRIR",
+        "story": "frase03_teresinha_fazer_sorrir_o_menino_story.mp4", "story_lote": "lote-frases-natal-1812",
+    },
     "2026-12-07": {
         "feed": ["ambrosio_card.png"], "feed_lote": "lote-santo-ambrosio",
         "feed_secao": "## FEED",
