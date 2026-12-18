@@ -447,6 +447,71 @@ CAL_SANTO = {
         "feed_secao": "## FRASE 7 JOAO CRUZ MAE",
         "story": "frase07_joao_cruz_ja_tinha_mae_story.mp4", "story_lote": "lote-frases-natal-1812",
     },
+    "2027-01-02": {
+        "feed": ["frase05_teresinha_olhos_de_jesus_coracao_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
+        "feed_secao": "## FRASE 5 TERESINHA OLHOS DE JESUS CORACAO",
+        "story": "frase05_teresinha_olhos_de_jesus_coracao_story.png", "story_lote": "lote-frases-semanal-0912",
+    },
+    "2027-01-03": {
+        "feed": ["frase04_joao_cruz_meus_sao_os_ceus_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
+        "feed_secao": "## FRASE 4 JOAO CRUZ MEUS SAO OS CEUS",
+        "story": "frase04_joao_cruz_meus_sao_os_ceus_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+    },
+    "2027-01-04": {
+        "feed": ["frase04_teresa_nao_nos_doa_o_tempo_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
+        "feed_secao": "## FRASE 4 TERESA NAO NOS DOA O TEMPO",
+        "story": "frase04_teresa_nao_nos_doa_o_tempo_story.png", "story_lote": "lote-frases-semanal-0912",
+    },
+    "2027-01-05": {
+        "feed": ["frase06_teresa_medo_de_oracao_mental_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
+        "feed_secao": "## FRASE 6 TERESA MEDO DE ORACAO MENTAL",
+        "story": "frase06_teresa_medo_de_oracao_mental_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+    },
+    "2027-01-06": {
+        "feed": ["frase06_teresa_santos_reis_da_lhe_o_coracao_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
+        "feed_secao": "## FRASE 6 TERESA SANTOS REIS DA LHE O CORACAO",
+        "story": "frase06_teresa_santos_reis_da_lhe_o_coracao_story.png", "story_lote": "lote-frases-semanal-0912",
+    },
+    "2027-01-07": {
+        "feed": ["frase07_joao_cruz_esposo_e_amigo_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
+        "feed_secao": "## FRASE 7 JOAO CRUZ ESPOSO E AMIGO",
+        "story": "frase07_joao_cruz_esposo_e_amigo_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+    },
+    "2027-01-08": {
+        "feed": ["frase05_teresinha_viver_de_amor_dissipar_medo_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
+        "feed_secao": "## FRASE 5 TERESINHA VIVER DE AMOR",
+        "story": "frase05_teresinha_viver_de_amor_dissipar_medo_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+    },
+    "2027-01-09": {
+        "feed": ["frase01_teresa_nao_tenhais_medo_sede_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
+        "feed_secao": "## FRASE 1 TERESA NAO TENHAIS MEDO SEDE",
+        "story": "frase01_teresa_nao_tenhais_medo_sede_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+    },
+    "2027-01-11": {
+        "feed": ["frase02_isabel_trindade_esquecer_me_de_mim_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
+        "feed_secao": "## FRASE 2 ISABEL TRINDADE ESQUECER DE MIM",
+        "story": "frase02_isabel_trindade_esquecer_me_de_mim_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+    },
+    "2027-01-12": {
+        "feed": ["frase03_teresa_nossa_senhora_fosse_minha_mae_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
+        "feed_secao": "## FRASE 3 TERESA NOSSA SENHORA MINHA MAE",
+        "story": "frase03_teresa_nossa_senhora_fosse_minha_mae_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+    },
+    "2027-01-13": {
+        "feed": ["frase01_teresa_tomais_em_conta_momentos_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
+        "feed_secao": "## FRASE 1 TERESA TOMAIS EM CONTA MOMENTOS",
+        "story": "frase01_teresa_tomais_em_conta_momentos_story.png", "story_lote": "lote-frases-semanal-0912",
+    },
+    "2027-01-14": {
+        "feed": ["frase02_joao_cruz_nao_tardaras_se_eu_esperar_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
+        "feed_secao": "## FRASE 2 JOAO CRUZ NAO TARDARAS SE EU ESPERAR",
+        "story": "frase02_joao_cruz_nao_tardaras_se_eu_esperar_story.png", "story_lote": "lote-frases-semanal-0912",
+    },
+    "2027-01-15": {
+        "feed": ["frase03_joao_cruz_obra_pequena_escondido_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
+        "feed_secao": "## FRASE 3 JOAO CRUZ OBRA PEQUENA ESCONDIDO",
+        "story": "frase03_joao_cruz_obra_pequena_escondido_story.png", "story_lote": "lote-frases-semanal-0912",
+    },
 }
 # SEGUNDA peca do mesmo dia (data -> mesmo formato de CAL_SANTO). Postada logo depois da primeira.
 CAL_SANTO_2 = {
