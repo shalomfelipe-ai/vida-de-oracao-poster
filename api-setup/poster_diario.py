@@ -158,6 +158,16 @@ CAL = {
     "2026-12-27": (["d27_capa.png", "d27_s2.png", "d27_s3.png", "d27_s4.png"], "lote-natal-oitava", "## FILHOS PEQUENOS CARROSSEL"),
     "2026-12-29": (["d29_post.png"], "lote-natal-oitava", "## BALANCO DO ANO INFOGRAFICO"),
     "2026-12-30": (["d30_card.png"], "lote-natal-oitava", "## DETERMINADA DETERMINACAO CARD"),
+    "2026-12-28": (["d28_reel.mp4"], "lote-natal-oitava", "## CACHOEIRA SANTOS INOCENTES"),  # REEL papel recortado (OK do Felipe 21/12)
+    "2026-12-31": (["d31_reel.mp4"], "lote-natal-oitava", "## FLOR FIM DE ANO"),  # REEL papel recortado (OK do Felipe 21/12)
+    # ===== A hora marcada 01-07/01/2027 (OK do Felipe 21/12) =====
+    "2027-01-01": (["j01_card.png"], "lote-hora-marcada", "## MAE DE DEUS CARD"),
+    "2027-01-02": (["j02_reel.mp4"], "lote-hora-marcada", "## SEGUNDA EU COMECO REEL"),
+    "2027-01-03": (["j03_capa.png", "j03_s2.png", "j03_s3.png", "j03_s4.png"], "lote-hora-marcada", "## EPIFANIA CARROSSEL"),
+    "2027-01-04": (["j04_capa.png", "j04_s2.png", "j04_s3.png"], "lote-hora-marcada", "## DIA NO PAPEL CARROSSEL"),
+    "2027-01-05": (["j05_reel.mp4"], "lote-hora-marcada", "## COLHERZINHA DE OLEO REEL"),
+    "2027-01-06": (["j06_reel.mp4"], "lote-hora-marcada", "## QUATRO VERDADES REEL"),
+    "2027-01-07": (["j07_capa.png", "j07_s2.png", "j07_s3.png"], "lote-hora-marcada", "## CUMPLICE CARROSSEL"),
     # ===== EXTRA feeds 29-30/07 (dias que estavam sem feed) =====
     "2026-07-29": (["06_jesus-eu-confio-em-vos.mp4"], "lote-reels-fundos", "REEL 06"),  # REEL (substitui card avulso)
     "2026-07-30": (["07_em-tuas-maos-pai.mp4"], "lote-reels-fundos", "REEL 07"),  # REEL (substitui card avulso)
