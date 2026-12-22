@@ -168,6 +168,14 @@ CAL = {
     "2027-01-05": (["j05_reel.mp4"], "lote-hora-marcada", "## COLHERZINHA DE OLEO REEL"),
     "2027-01-06": (["j06_reel.mp4"], "lote-hora-marcada", "## QUATRO VERDADES REEL"),
     "2027-01-07": (["j07_capa.png", "j07_s2.png", "j07_s3.png"], "lote-hora-marcada", "## CUMPLICE CARROSSEL"),
+    # ===== Sentei pra rezar. E agora? 08-14/01/2027 (OK do Felipe 22/12) =====
+    "2027-01-08": (["s08_capa.png", "s08_s2.png", "s08_s3.png", "s08_s4.png", "s08_s5.png", "s08_s6.png", "s08_s7.png"], "lote-sentei", "## ATE VER QUE ESTA BOM CARROSSEL"),
+    "2027-01-09": (["s09_reel.mp4"], "lote-sentei", "## EU NAO SEI REZAR REEL"),
+    "2027-01-10": (["s10_card.png"], "lote-sentei", "## BATISMO DO SENHOR CARD"),
+    "2027-01-11": (["s11_capa.png", "s11_s2.png", "s11_s3.png", "s11_s4.png", "s11_s5.png", "s11_s6.png"], "lote-sentei", "## QUATRO SALMOS CARROSSEL"),
+    "2027-01-12": (["s12_reel.mp4"], "lote-sentei", "## RECONHECI PELOS PASSOS REEL"),
+    "2027-01-13": (["s13_reel.mp4"], "lote-sentei", "## MANGUEIRA DOIS SABORES REEL"),
+    "2027-01-14": (["s14_capa.png", "s14_s2.png", "s14_s3.png", "s14_s4.png", "s14_s5.png", "s14_s6.png"], "lote-sentei", "## A ORACAO MUDA DEUS CARROSSEL"),
     # ===== EXTRA feeds 29-30/07 (dias que estavam sem feed) =====
     "2026-07-29": (["06_jesus-eu-confio-em-vos.mp4"], "lote-reels-fundos", "REEL 06"),  # REEL (substitui card avulso)
     "2026-07-30": (["07_em-tuas-maos-pai.mp4"], "lote-reels-fundos", "REEL 07"),  # REEL (substitui card avulso)
