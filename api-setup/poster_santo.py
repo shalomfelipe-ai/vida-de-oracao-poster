@@ -32,6 +32,36 @@ except Exception:
 
 # data -> dict(feed=[arquivos], feed_lote, feed_secao, story=arquivo|None, story_lote)
 CAL_SANTO = {
+    "2027-01-16": {
+        "feed": ["frase01_teresa_por_baixinho_que_fale.mp4"], "feed_lote": "lote-frases-semanal-2312",
+        "feed_secao": "## FRASE 1 TERESA BAIXINHO",
+        "story": "frase01_teresa_por_baixinho_que_fale_story.mp4", "story_lote": "lote-frases-semanal-2312",
+    },
+    "2027-01-18": {
+        "feed": ["frase02_teresa_assobio_do_pastor.mp4"], "feed_lote": "lote-frases-semanal-2312",
+        "feed_secao": "## FRASE 2 TERESA ASSOBIO",
+        "story": "frase02_teresa_assobio_do_pastor_story.mp4", "story_lote": "lote-frases-semanal-2312",
+    },
+    "2027-01-19": {
+        "feed": ["frase03_teresa_acharemos_alivio_em_conta_las.mp4"], "feed_lote": "lote-frases-semanal-2312",
+        "feed_secao": "## FRASE 3 TERESA CONTAR",
+        "story": "frase03_teresa_acharemos_alivio_em_conta_las_story.mp4", "story_lote": "lote-frases-semanal-2312",
+    },
+    "2027-01-20": {
+        "feed": ["frase04_joao_cruz_nega_os_teus_desejos.mp4"], "feed_lote": "lote-frases-semanal-2312",
+        "feed_secao": "## FRASE 4 JOAO CRUZ DESEJOS",
+        "story": "frase04_joao_cruz_nega_os_teus_desejos_story.mp4", "story_lote": "lote-frases-semanal-2312",
+    },
+    "2027-01-21": {
+        "feed": ["frase05_joao_cruz_um_so_pensamento.mp4"], "feed_lote": "lote-frases-semanal-2312",
+        "feed_secao": "## FRASE 5 JOAO CRUZ PENSAMENTO",
+        "story": "frase05_joao_cruz_um_so_pensamento_story.mp4", "story_lote": "lote-frases-semanal-2312",
+    },
+    "2027-01-22": {
+        "feed": ["frase06_teresinha_tinha_sede_de_amor.mp4"], "feed_lote": "lote-frases-semanal-2312",
+        "feed_secao": "## FRASE 6 TERESINHA SEDE",
+        "story": "frase06_teresinha_tinha_sede_de_amor_story.mp4", "story_lote": "lote-frases-semanal-2312",
+    },
     "2027-01-10": {
         "feed": ["teresinha_neve_reel.mp4"], "feed_lote": "lote-santo-teresinha-neve",
         "feed_secao": "## FEED",
