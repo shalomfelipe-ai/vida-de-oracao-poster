@@ -50,7 +50,7 @@ Quem sabe hoje à noite, com meia hora de silêncio, dê para contar a Ele as ne
 **Legenda:**
 São João da Cruz escreveu uma frase que, à primeira leitura, parece que tira tudo da gente: nega os teus desejos e acharás o que deseja o teu coração. Só que a frase seguinte, no mesmo Dito de Luz e Amor, muda o tom e pergunta: que sabes tu se o teu apetite é segundo Deus?
 
-O que me chama atenção é que ele separa duas coisas reais. De um lado ficam os desejos que a gente tem no dia, a pressa, a vontade de ser bem tratado, de ter razão. De outro ficam o que o coração deseja lá no fundo, e isso a gente só descobre devagar, na oração. João da Cruz diz que o caminho passa por soltar os primeiros para chegar ao segundo.
+O que me chama atenção é que ele separa duas coisas reais. De um lado ficam os desejos que a gente tem no dia, a pressa, a vontade de ser bem tratado, de ter razão. De outro fica o que o coração deseja lá no fundo, e isso a gente só descobre devagar, na oração. João da Cruz diz que o caminho passa por soltar os primeiros para chegar ao segundo.
 
 Pensa se não valeria a pena, nesta semana, anotar três desejos que andam mandando em você e levar essa folha para dez minutos de oração mental, perguntando a Nosso Senhor, em silêncio, se aquilo é segundo Ele.
 
