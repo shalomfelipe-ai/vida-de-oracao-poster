@@ -10,17 +10,17 @@ e poster_stories ficam santo-aware e ignoram estas pecas na checagem "ja no ar"
 (feed regular so conta a partir das 11h BRT; story regular ignora o id do santo).
 
 Guard proprio: posted_santo.json (chaves 'AAAA-MM-DD-feed' e 'AAAA-MM-DD-story').
-Dedup entre PC e nuvem: se ja ha um feed de MANHA no ar (hora < 11 BRT), assume que
-o santo ja foi postado por outra maquina e nao republica.
+Dedup entre PC e nuvem: se ja ha hoje um feed com a legenda DESTA peca, ela ja saiu e nao
+republica. Posts feitos a mao, com outra legenda, nao bloqueiam (25/12/2026).
 """
-import re, sys, json, datetime, os
+import re, sys, json, datetime, os, difflib
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 INSTA = HERE.parent
 sys.path.insert(0, str(HERE))
 from postar_instagram_api import (publish_reel, publish, load_secrets, feed_hoje_ids_brt,  # noqa
-                                  container_com_fallback, _post)
+                                  container_com_fallback, _post, _get)
 try:
     from alerta_telegram import alertar_falha as _alerta_falha, alertar_sucesso as _alerta_ok
 except Exception:
@@ -773,6 +773,29 @@ def _rotulo(cfg):
     return f"{tipo} ({nome})" if nome else tipo
 
 
+def _mesma_legenda(no_ar, nossa):
+    """True se a legenda no ar e a da nossa peca. Sem legenda = na duvida, conta como nossa.
+    Compara por semelhanca para uma correcao feita a mao na legenda nao gerar duplicata."""
+    a, b = (" ".join((x or "").split())[:300] for x in (no_ar, nossa))
+    if not a:
+        return True
+    return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() >= 0.5
+
+
+def _peca_no_ar(cfg, feeds, secrets):
+    """O feed DESTA peca ja esta no ar? (Felipe 25/12: o reel do Hino das Laudes, postado a mao
+    de manha, bloqueou as pecas de Natal.) feeds = [(id, hora)] de hoje. Peca so de story nao
+    tem legenda para comparar: vale a regra antiga (qualquer feed antes das 11h BRT)."""
+    if not cfg.get("feed"):
+        return any(t.hour < 11 for _m, t in feeds)
+    if not feeds:
+        return False
+    nossa = extrair_legenda(cfg["feed_lote"], cfg["feed_secao"])
+    d = _get(f"{secrets['IG_USER_ID']}/media", {"fields": "id,caption", "limit": 25}, secrets["ACCESS_TOKEN"])
+    leg = {str(m["id"]): m.get("caption") for m in d.get("data", [])}
+    return any(_mesma_legenda(leg.get(str(m)), nossa) for m, _t in feeds)
+
+
 def main1():
     hoje = datetime.date.today().strftime("%Y-%m-%d")
     if hoje not in CAL_SANTO:
@@ -785,15 +808,14 @@ def main1():
     try:
         secrets = load_secrets()
         feeds = feed_hoje_ids_brt(secrets["IG_USER_ID"], secrets["ACCESS_TOKEN"], hoje)
+        # Ignora a 2a peca nossa; so conta como "ja no ar" o feed com a legenda desta peca.
+        _v2 = state.get(f"{hoje}-feed2")
+        _mid2 = _v2.get("media_id") if isinstance(_v2, dict) else None
+        manha_no_ar = _peca_no_ar(cfg, [(m, x) for (m, x) in feeds if m != _mid2], secrets)
     except Exception as e:
         registrar(f"AVISO {hoje}: checagem 'ja no ar' falhou ({repr(e)[:150]}) NAO posto (nao arriscar duplicata).")
         _alerta_falha(f"{_rotulo(cfg)} {hoje} (checagem)", e)
         return
-    # Se ja ha feed de MANHA (hora < 11 BRT), o santo ja saiu (PC ou nuvem): nao republica.
-    _v2 = state.get(f"{hoje}-feed2")
-    _mid2 = _v2.get("media_id") if isinstance(_v2, dict) else None
-    feeds_outros = [(m, t) for (m, t) in feeds if m != _mid2]
-    manha_no_ar = any(t.hour < 11 for _mid, t in feeds_outros)
 
     # ---------- FEED (reel) ----------
     if feed_key in state:
@@ -875,18 +897,19 @@ def main2():
     try:
         secrets = load_secrets()
         feeds = feed_hoje_ids_brt(secrets["IG_USER_ID"], secrets["ACCESS_TOKEN"], hoje)
+        v2 = state.get(fk)
+        nossos = {v1.get("media_id"), v2.get("media_id") if isinstance(v2, dict) else None}
+        feed2_no_ar = _peca_no_ar(cfg, [(m, x) for (m, x) in feeds if m not in nossos], secrets)
     except Exception as e:
         registrar(f"AVISO {hoje}: checagem 2a peca falhou ({repr(e)[:150]}) NAO posto.")
         _alerta_falha(f"{_rotulo(cfg)} {hoje} 2a (checagem)", e)
         return
-    v2 = state.get(fk)
-    nossos = {v1.get("media_id"), v2.get("media_id") if isinstance(v2, dict) else None}
-    if any(t.hour < 11 and m not in nossos for m, t in feeds):
+    if feed2_no_ar:
         for k in (fk, sk):
             if k not in state:
                 state[k] = {"quando": now(), "media_id": "ja-no-ar"}
         _save_state(STATE, state)
-        registrar(f"{hoje}: ha feed de manha de outra origem — 2a peca nao republicada.")
+        registrar(f"{hoje}: 2a peca do santo ja no ar (outra maquina) — nao republico.")
         return
     if fk not in state and not cfg.get("feed"):
         state[fk] = {"quando": now(), "media_id": "sem-feed"}
@@ -899,7 +922,10 @@ def main2():
         else:
             try:
                 legenda = extrair_legenda(cfg["feed_lote"], cfg["feed_secao"])
-                mid = publish(secrets["IG_USER_ID"], imgs, legenda, secrets)
+                if imgs[0].lower().endswith((".mp4", ".mov", ".m4v")):
+                    mid = publish_reel(secrets["IG_USER_ID"], imgs[0], legenda, secrets, share_to_feed=True)
+                else:
+                    mid = publish(secrets["IG_USER_ID"], imgs, legenda, secrets)
                 state[fk] = {"quando": now(), "media_id": mid}
                 _save_state(STATE, state)
                 registrar(f"OK {hoje}: feed 2 do santo publicado media_id={mid}")
