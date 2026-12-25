@@ -195,7 +195,7 @@ CAL_S = {
     "2026-12-27": ("lote-natal-oitava/d27_story1.mp4", "lote-stories-natal-2512/m2_27-12_teresinha_sagrada_familia_vida_comum.mp4", "lote-dezembro"),
     "2026-12-29": ("lote-natal-oitava/d29_story1.mp4", "lote-stories-natal-2512/m3_29-12_joao_cruz_ver_a_deus_com_os_olhos.mp4", "lote-dezembro"),
     "2026-12-31": ("lote-natal-oitava/d31_story1.mp4", "lote-stories-natal-2512/m4_31-12_teresa_neste_natal_um_grandissimo_amor.mp4", "lote-dezembro"),
-    "2027-01-01": (None, "lote-stories-natal-2512/m5_01-01_teresa_alegria_de_alma_neste_natal.mp4", "lote-dezembro"),
+    "2027-01-01": ("lote-hora-marcada/j01_story.png", "lote-stories-natal-2512/m5_01-01_teresa_alegria_de_alma_neste_natal.mp4", "lote-dezembro"),
     "2027-01-02": ("lote-hora-marcada/j02_story1.png", "lote-hora-marcada/j02_story2.png", "lote-dezembro"),
     "2027-01-03": ("lote-hora-marcada/j03_story1.png", "lote-hora-marcada/j03_story2.png", "lote-dezembro"),
     "2027-01-04": ("lote-hora-marcada/j04_story1.png", "lote-hora-marcada/j04_story2.png", "lote-dezembro"),
