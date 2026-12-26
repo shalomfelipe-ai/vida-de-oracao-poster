@@ -169,7 +169,7 @@ CAL = {
     "2027-01-06": (["j06_reel.mp4"], "lote-hora-marcada", "## QUATRO VERDADES REEL"),
     "2027-01-07": (["j07_capa.png", "j07_s2.png", "j07_s3.png"], "lote-hora-marcada", "## CUMPLICE CARROSSEL"),
     # ===== Sentei pra rezar. E agora? 08-14/01/2027 (OK do Felipe 22/12) =====
-    "2027-01-08": (["s08_capa.png", "s08_s2.png", "s08_s3.png", "s08_s4.png", "s08_s5.png", "s08_s6.png", "s08_s7.png"], "lote-sentei", "## ATE VER QUE ESTA BOM CARROSSEL"),
+    "2027-01-08": (["cinco_passos_reel.mp4"], "lote-cinco-passos", "## CINCO PASSOS REEL"),  # REEL no lugar do carrossel s08 (OK do Felipe 26/12)
     "2027-01-09": (["s09_reel.mp4"], "lote-sentei", "## EU NAO SEI REZAR REEL"),
     "2027-01-10": (["s10_card.png"], "lote-sentei", "## BATISMO DO SENHOR CARD"),
     "2027-01-11": (["s11_capa.png", "s11_s2.png", "s11_s3.png", "s11_s4.png", "s11_s5.png", "s11_s6.png"], "lote-sentei", "## QUATRO SALMOS CARROSSEL"),

@@ -202,7 +202,7 @@ CAL_S = {
     "2027-01-05": ("lote-hora-marcada/j05_story1.png", "lote-hora-marcada/j05_story2.png", "lote-dezembro"),
     "2027-01-06": ("lote-hora-marcada/j06_story1.png", "lote-hora-marcada/j06_story2.png", "lote-dezembro"),
     "2027-01-07": ("lote-hora-marcada/j07_story1.png", "lote-hora-marcada/j07_story2.png", "lote-dezembro"),
-    "2027-01-08": ("lote-sentei/s08_story1.png", "lote-sentei/s08_story2.png", "lote-dezembro"),
+    "2027-01-08": ("lote-sentei/s08_story1.png", "lote-cinco-passos/s08_story2_reel.png", "lote-dezembro"),
     "2027-01-09": ("lote-sentei/s09_story1.png", "lote-sentei/s09_story2.png", "lote-dezembro"),
     "2027-01-10": ("lote-sentei/s10_story1.png", "lote-sentei/s10_story2.png", "lote-dezembro"),
     "2027-01-11": ("lote-sentei/s11_story1.png", "lote-sentei/s11_story2.png", "lote-dezembro"),

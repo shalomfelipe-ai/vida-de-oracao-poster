@@ -478,14 +478,14 @@ CAL_SANTO = {
         "story": "frase07_joao_cruz_ja_tinha_mae_story.mp4", "story_lote": "lote-frases-natal-1812",
     },
     "2027-01-02": {
-        "feed": ["frase05_teresinha_olhos_de_jesus_coracao_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
-        "feed_secao": "## FRASE 5 TERESINHA OLHOS DE JESUS CORACAO",
-        "story": "frase05_teresinha_olhos_de_jesus_coracao_story.png", "story_lote": "lote-frases-semanal-0912",
+        "feed": ["basilio_gregorio_card.png"], "feed_lote": "lote-santo-basilio-gregorio",
+        "feed_secao": "## BASILIO E GREGORIO",
+        "story": "basilio_gregorio_story.png", "story_lote": "lote-santo-basilio-gregorio",
     },
     "2027-01-03": {
-        "feed": ["frase04_joao_cruz_meus_sao_os_ceus_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
-        "feed_secao": "## FRASE 4 JOAO CRUZ MEUS SAO OS CEUS",
-        "story": "frase04_joao_cruz_meus_sao_os_ceus_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+        "feed": ["epifania_card.png"], "feed_lote": "lote-santo-epifania",
+        "feed_secao": "## EPIFANIA",
+        "story": "epifania_story.png", "story_lote": "lote-santo-epifania",
     },
     "2027-01-04": {
         "feed": ["frase04_teresa_nao_nos_doa_o_tempo_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
@@ -545,6 +545,16 @@ CAL_SANTO = {
 }
 # SEGUNDA peca do mesmo dia (data -> mesmo formato de CAL_SANTO). Postada logo depois da primeira.
 CAL_SANTO_2 = {
+    "2027-01-02": {
+        "feed": ["frase05_teresinha_olhos_de_jesus_coracao_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
+        "feed_secao": "## FRASE 5 TERESINHA OLHOS DE JESUS CORACAO",
+        "story": "frase05_teresinha_olhos_de_jesus_coracao_story.png", "story_lote": "lote-frases-semanal-0912",
+    },
+    "2027-01-03": {
+        "feed": ["frase04_joao_cruz_meus_sao_os_ceus_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
+        "feed_secao": "## FRASE 4 JOAO CRUZ MEUS SAO OS CEUS",
+        "story": "frase04_joao_cruz_meus_sao_os_ceus_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+    },
     "2026-12-25": {
         "feed": ["frase06_teresa_nasce_hoje_na_lapa_escrita.mp4"], "feed_lote": "lote-frases-semanal-0212",
         "feed_secao": "## FRASE 6 TERESA NASCE HOJE NA LAPA",
