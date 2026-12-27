@@ -488,9 +488,9 @@ CAL_SANTO = {
         "story": "epifania_story.png", "story_lote": "lote-santo-epifania",
     },
     "2027-01-04": {
-        "feed": ["frase04_teresa_nao_nos_doa_o_tempo_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
-        "feed_secao": "## FRASE 4 TERESA NAO NOS DOA O TEMPO",
-        "story": "frase04_teresa_nao_nos_doa_o_tempo_story.png", "story_lote": "lote-frases-semanal-0912",
+        "feed": ["chavara_card.png", "chavara_carrossel2_polaroid.png"], "feed_lote": "lote-santo-chavara",
+        "feed_secao": "## SAO KURIAKOS ELIAS CHAVARA",
+        "story": "chavara_story.png", "story_lote": "lote-santo-chavara",
     },
     "2027-01-05": {
         "feed": ["frase06_teresa_medo_de_oracao_mental_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
@@ -545,6 +545,15 @@ CAL_SANTO = {
 }
 # SEGUNDA peca do mesmo dia (data -> mesmo formato de CAL_SANTO). Postada logo depois da primeira.
 CAL_SANTO_2 = {
+    "2027-01-04": {
+        "feed": [], "feed_lote": "lote-santo-chavara",
+        "story": "chavara_story2_polaroid.png", "story_lote": "lote-santo-chavara",
+    },
+    "2027-01-05": {
+        "feed": ["frase04_teresa_nao_nos_doa_o_tempo_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
+        "feed_secao": "## FRASE 4 TERESA NAO NOS DOA O TEMPO",
+        "story": "frase04_teresa_nao_nos_doa_o_tempo_story.png", "story_lote": "lote-frases-semanal-0912",
+    },
     "2027-01-08": {
         "feed": ["frase05_teresinha_viver_de_amor_dissipar_medo_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
         "feed_secao": "## FRASE 5 TERESINHA VIVER DE AMOR",
