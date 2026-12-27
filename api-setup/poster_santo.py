@@ -508,9 +508,9 @@ CAL_SANTO = {
         "story": "frase07_joao_cruz_esposo_e_amigo_story60.mp4", "story_lote": "lote-frases-semanal-1612",
     },
     "2027-01-08": {
-        "feed": ["frase05_teresinha_viver_de_amor_dissipar_medo_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
-        "feed_secao": "## FRASE 5 TERESINHA VIVER DE AMOR",
-        "story": "frase05_teresinha_viver_de_amor_dissipar_medo_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+        "feed": ["pedro_tomas_card.png"], "feed_lote": "lote-santo-pedro-tomas",
+        "feed_secao": "## SAO PEDRO TOMAS",
+        "story": "pedro_tomas_story.png", "story_lote": "lote-santo-pedro-tomas",
     },
     "2027-01-09": {
         "feed": ["frase01_teresa_nao_tenhais_medo_sede_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
@@ -545,6 +545,11 @@ CAL_SANTO = {
 }
 # SEGUNDA peca do mesmo dia (data -> mesmo formato de CAL_SANTO). Postada logo depois da primeira.
 CAL_SANTO_2 = {
+    "2027-01-08": {
+        "feed": ["frase05_teresinha_viver_de_amor_dissipar_medo_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
+        "feed_secao": "## FRASE 5 TERESINHA VIVER DE AMOR",
+        "story": "frase05_teresinha_viver_de_amor_dissipar_medo_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+    },
     "2027-01-02": {
         "feed": ["frase05_teresinha_olhos_de_jesus_coracao_escrita.mp4"], "feed_lote": "lote-frases-semanal-0912",
         "feed_secao": "## FRASE 5 TERESINHA OLHOS DE JESUS CORACAO",
