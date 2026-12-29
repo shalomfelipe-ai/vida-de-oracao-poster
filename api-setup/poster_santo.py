@@ -10,6 +10,9 @@ e poster_stories ficam santo-aware e ignoram estas pecas na checagem "ja no ar"
 (feed regular so conta a partir das 11h BRT; story regular ignora o id do santo).
 
 Guard proprio: posted_santo.json (chaves 'AAAA-MM-DD-feed' e 'AAAA-MM-DD-story').
+Modo --uma (Felipe 29/12/2026, pecas espalhadas no dia): cada chamada publica so a PROXIMA
+peca pendente (feed 1, story 1, feed 2, story 2). O PC chama as 11h, 12h, 13h e 14h de Viena.
+Sem argumento publica tudo o que faltar (rede de seguranca das 15h e da nuvem).
 Dedup entre PC e nuvem: se ja ha hoje um feed com a legenda DESTA peca, ela ja saiu e nao
 republica. Posts feitos a mao, com outra legenda, nao bloqueiam (25/12/2026).
 """
@@ -716,10 +719,15 @@ def _save_state(p, d):
 
 # ---- helpers lidos por poster_diario / poster_stories (santo-aware) ----
 def santo_feed_ids_hoje(hoje):
-    """Ids de media do reel do santo de hoje (pra poster_diario desconsiderar)."""
-    v = _load_state(STATE).get(f"{hoje}-feed")
-    mid = v.get("media_id") if isinstance(v, dict) else None
-    return [mid] if mid and mid != "ja-no-ar" else []
+    """Ids dos feeds de santo de hoje (1a e 2a peca), pra poster_diario desconsiderar."""
+    st = _load_state(STATE)
+    out = []
+    for k in (f"{hoje}-feed", f"{hoje}-feed2"):
+        v = st.get(k)
+        mid = v.get("media_id") if isinstance(v, dict) else None
+        if mid and mid not in ("ja-no-ar", "sem-feed"):
+            out.append(mid)
+    return out
 
 
 def santo_story_id_hoje(hoje):
@@ -820,8 +828,29 @@ def _peca_no_ar(cfg, feeds, secrets):
     return any(_mesma_legenda(leg.get(str(m)), nossa) for m, _t in feeds)
 
 
-def main1():
+def _story_da_tentativa_no_ar(cfg, hoje, rotulo, secrets):
+    """So depois de um ERRO de story hoje: a Meta pode ter publicado mesmo assim.
+    Compara a arte com os stories no ar antes de tentar de novo (nunca duplicar)."""
+    try:
+        log = (HERE / "santo_log.txt").read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return False
+    if f"ERRO {hoje} ({rotulo}):" not in log:
+        return False
+    from poster_stories import _arte_ja_no_ar
+    nome = cfg["story"]
+    img = (INSTA / nome) if "/" in nome else (INSTA / cfg["story_lote"] / nome)
+    return _arte_ja_no_ar(secrets, hoje, "manha", "", img, [])
+
+
+def main1(uma=False):
+    """Publica a 1a peca (feed + story). Com uma=True para depois de UMA publicacao
+    e devolve True se publicou."""
     hoje = datetime.date.today().strftime("%Y-%m-%d")
+    if uma:
+        c, st = CAL_SANTO.get(hoje), _load_state(STATE)
+        if not c or (f"{hoje}-feed" in st and (not c.get("story") or f"{hoje}-story" in st)):
+            return False
     if hoje not in CAL_SANTO:
         registrar(f"sem santo do dia para hoje ({hoje}) — nada postado.")
         return
@@ -835,7 +864,14 @@ def main1():
         # Ignora a 2a peca nossa; so conta como "ja no ar" o feed com a legenda desta peca.
         _v2 = state.get(f"{hoje}-feed2")
         _mid2 = _v2.get("media_id") if isinstance(_v2, dict) else None
-        manha_no_ar = _peca_no_ar(cfg, [(m, x) for (m, x) in feeds if m != _mid2], secrets)
+        # O feed 1 que ESTA maquina publicou tambem nao conta: o story sai numa hora separada.
+        _v1 = state.get(feed_key)
+        _mid1 = _v1.get("media_id") if isinstance(_v1, dict) else None
+        manha_no_ar = _peca_no_ar(cfg, [(m, x) for (m, x) in feeds if m not in (_mid1, _mid2)], secrets)
+        if _mid1 == "ja-no-ar":
+            manha_no_ar = True
+        story_no_ar = bool(cfg.get("story")) and story_key not in state and \
+            _story_da_tentativa_no_ar(cfg, hoje, "story", secrets)
     except Exception as e:
         registrar(f"AVISO {hoje}: checagem 'ja no ar' falhou ({repr(e)[:150]}) NAO posto (nao arriscar duplicata).")
         _alerta_falha(f"{_rotulo(cfg)} {hoje} (checagem)", e)
@@ -843,7 +879,8 @@ def main1():
 
     # ---------- FEED (reel) ----------
     if feed_key in state:
-        registrar(f"{feed_key} ja postado antes — pulando feed.")
+        if not uma:
+            registrar(f"{feed_key} ja postado antes — pulando feed.")
     elif not cfg.get("feed"):
         pass  # peca so de story (ex.: divulgacao do livro): sem feed neste dia
     elif manha_no_ar:
@@ -866,6 +903,8 @@ def main1():
                 _save_state(STATE, state)
                 registrar(f"OK {hoje}: feed do santo publicado media_id={mid}")
                 _alerta_ok(f"{_rotulo(cfg)} {hoje} (feed)", mid)
+                if uma:
+                    return True
             except Exception as e:
                 registrar(f"ERRO {hoje} (feed): {repr(e)[:300]}")
                 _alerta_falha(f"{_rotulo(cfg)} {hoje} (feed)", e)
@@ -882,6 +921,11 @@ def main1():
         _save_state(STATE, state)
         registrar(f"{hoje}: story do santo ja no ar (outra maquina) — nao republico.")
         return
+    if story_no_ar:
+        state[story_key] = {"quando": now(), "media_id": "publicado-na-tentativa-anterior"}
+        _save_state(STATE, state)
+        registrar(f"{hoje}: story do santo saiu na tentativa anterior — nao republico.")
+        return
     img = (INSTA / nome) if "/" in nome else (INSTA / cfg["story_lote"] / nome)
     if not img.exists():
         registrar(f"ERRO {hoje}: story faltando: {img}")
@@ -892,12 +936,13 @@ def main1():
         _save_state(STATE, state)
         registrar(f"OK {hoje}: story do santo publicado ({nome}) media_id={mid}")
         _alerta_ok(f"{_rotulo(cfg)} {hoje} (story)", mid)
+        return True
     except Exception as e:
         registrar(f"ERRO {hoje} (story): {repr(e)[:300]}")
         _alerta_falha(f"{_rotulo(cfg)} {hoje} (story)", e)
 
 
-def main2():
+def main2(uma=False):
     """Segunda peca de santo no mesmo dia (CAL_SANTO_2). Nunca duplica: se a 1a peca ja
     estava no ar por outra maquina ('ja-no-ar') ou ha outro feed de manha alem das nossas, pula."""
     hoje = datetime.date.today().strftime("%Y-%m-%d")
@@ -954,6 +999,8 @@ def main2():
                 _save_state(STATE, state)
                 registrar(f"OK {hoje}: feed 2 do santo publicado media_id={mid}")
                 _alerta_ok(f"{_rotulo(cfg)} {hoje} (feed 2)", mid)
+                if uma:
+                    return True
             except Exception as e:
                 registrar(f"ERRO {hoje} (feed 2): {repr(e)[:300]}")
                 _alerta_falha(f"{_rotulo(cfg)} {hoje} (feed 2)", e)
@@ -967,6 +1014,17 @@ def main2():
             _save_state(STATE, state)
             registrar(f"{hoje}: story 2 pulado (story 1 nao foi nosso).")
             return
+        try:
+            repetido = _story_da_tentativa_no_ar(cfg, hoje, "story 2", secrets)
+        except Exception as e:
+            registrar(f"AVISO {hoje}: checagem do story 2 falhou ({repr(e)[:150]}) NAO posto.")
+            _alerta_falha(f"{_rotulo(cfg)} {hoje} story 2 (checagem)", e)
+            return
+        if repetido:
+            state[sk] = {"quando": now(), "media_id": "publicado-na-tentativa-anterior"}
+            _save_state(STATE, state)
+            registrar(f"{hoje}: story 2 saiu na tentativa anterior — nao republico.")
+            return
         img = (INSTA / nome) if "/" in nome else (INSTA / cfg["story_lote"] / nome)
         if not img.exists():
             registrar(f"ERRO {hoje}: story 2 faltando: {img}")
@@ -977,12 +1035,25 @@ def main2():
             _save_state(STATE, state)
             registrar(f"OK {hoje}: story 2 do santo publicado ({nome}) media_id={mid}")
             _alerta_ok(f"{_rotulo(cfg)} {hoje} (story 2)", mid)
+            return True
         except Exception as e:
             registrar(f"ERRO {hoje} (story 2): {repr(e)[:300]}")
             _alerta_falha(f"{_rotulo(cfg)} {hoje} (story 2)", e)
 
 
+def _hora_da_moradas(hoje):
+    """No verao europeu a Moradas sai as 11h de Viena (6h BRT), na mesma hora da 1a chamada."""
+    brt = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3)))
+    return hoje >= "2027-01-01" and brt.hour < 7
+
+
 def main():
+    if "--uma" in sys.argv:
+        if _hora_da_moradas(datetime.date.today().strftime("%Y-%m-%d")):
+            return
+        if not main1(uma=True):
+            main2(uma=True)
+        return
     main1()
     main2()
 

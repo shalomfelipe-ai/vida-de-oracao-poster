@@ -1,18 +1,19 @@
 # Backup na nuvem do poster do @felipebzr_ (Vida de Oracao).
-# O TITULAR e o PC do Felipe (tarefas do Windows 9h/12h/17h BRT).
+# O TITULAR e o PC do Felipe (hora de Viena: santo 11h-14h, story 15h, feed 17h, story 22h).
 # Este workflow roda ~45 min DEPOIS de cada slot e so publica se o conteudo
 # do dia ainda NAO estiver no ar (checagem via API). Nunca duplica.
 name: poster-backup
 
 on:
   schedule:
-    - cron: '45 12 * * *'   # 09:45 BRT -> story da manha
-    - cron: '45 15 * * *'   # 12:45 BRT -> feed
-    - cron: '45 20 * * *'   # 17:45 BRT -> story da tarde
+    - cron: '45 12 * * *'   # 13:45 Viena -> santo (so age se o PC nao postou o das 11h)
+    - cron: '45 14 * * *'   # 15:45 Viena -> story da manha
+    - cron: '45 16 * * *'   # 17:45 Viena -> feed
+    - cron: '45 21 * * *'   # 22:45 Viena -> story da tarde
   workflow_dispatch:
     inputs:
       modo:
-        description: 'auto | feed | manha | tarde'
+        description: 'auto | santo | manha | feed | tarde'
         required: false
         default: 'auto'
 
@@ -41,13 +42,15 @@ jobs:
           MODO="${{ github.event.inputs.modo || 'auto' }}"
           if [ "$MODO" = "auto" ]; then
             case "${{ github.event.schedule }}" in
-              "45 12 * * *") MODO=manha ;;
-              "45 15 * * *") MODO=feed  ;;
-              "45 20 * * *") MODO=tarde ;;
+              "45 12 * * *") MODO=santo ;;
+              "45 14 * * *") MODO=manha ;;
+              "45 16 * * *") MODO=feed  ;;
+              "45 21 * * *") MODO=tarde ;;
               *)
                 H=$(date -u +%H)
-                if [ "$H" -lt 14 ]; then MODO=manha
-                elif [ "$H" -lt 18 ]; then MODO=feed
+                if [ "$H" -lt 14 ]; then MODO=santo
+                elif [ "$H" -lt 16 ]; then MODO=manha
+                elif [ "$H" -lt 21 ]; then MODO=feed
                 else MODO=tarde; fi ;;
             esac
           fi
@@ -60,9 +63,12 @@ jobs:
         working-directory: api-setup
         run: |
           MODO="${{ steps.modo.outputs.modo }}"
-          # Santo do dia e peca EXTRA da manha (roda ANTES do story regular; nao bloqueia a fila).
-          if [ "$MODO" = "manha" ]; then python poster_santo.py || true; fi
-          if [ "$MODO" = "feed" ]; then python poster_diario.py; else python poster_stories.py "$MODO"; fi
+          # Santo do dia e peca EXTRA, com horario proprio (nao bloqueia a fila).
+          case "$MODO" in
+            santo) python poster_santo.py || true ;;
+            feed)  python poster_diario.py ;;
+            *)     python poster_stories.py "$MODO" ;;
+          esac
 
       - name: Guardar estado e logs no repo
         run: |
