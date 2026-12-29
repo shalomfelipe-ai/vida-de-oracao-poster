@@ -176,6 +176,13 @@ CAL = {
     "2027-01-12": (["s12_reel.mp4"], "lote-sentei", "## RECONHECI PELOS PASSOS REEL"),
     "2027-01-13": (["s13_reel.mp4"], "lote-sentei", "## MANGUEIRA DOIS SABORES REEL"),
     "2027-01-14": (["s14_capa.png", "s14_s2.png", "s14_s3.png", "s14_s4.png", "s14_s5.png", "s14_s6.png"], "lote-sentei", "## A ORACAO MUDA DEUS CARROSSEL"),
+    "2027-01-15": (["f15_reel.mp4"], "lote-fala-senhor", "## PRIMEIRO FALAR DEPOIS CALAR REEL"),
+    "2027-01-16": (["f16_capa.png", "f16_s2.png", "f16_s3.png", "f16_s4.png", "f16_s5.png", "f16_s6.png"], "lote-fala-senhor", "## DENTRO DA BARCA CARROSSEL"),
+    "2027-01-17": (["f17_card.png"], "lote-fala-senhor", "## MENINO SAMUEL CARD"),
+    "2027-01-18": (["f18_reel.mp4"], "lote-fala-senhor", "## ELE VAI ME ENCONTRAR AQUI REEL"),
+    "2027-01-19": (["f19_capa.png", "f19_s2.png", "f19_s3.png", "f19_s4.png", "f19_s5.png", "f19_s6.png"], "lote-fala-senhor", "## QUATRO JANELAS CARROSSEL"),
+    "2027-01-20": (["f20_reel.mp4"], "lote-fala-senhor", "## SUBLINHADO VERMELHO REEL"),
+    "2027-01-21": (["f21_capa.png", "f21_s2.png", "f21_s3.png", "f21_s4.png", "f21_s5.png", "f21_s6.png"], "lote-fala-senhor", "## JESUS ESCUTA PRIMEIRO CARROSSEL"),
     # ===== EXTRA feeds 29-30/07 (dias que estavam sem feed) =====
     "2026-07-29": (["06_jesus-eu-confio-em-vos.mp4"], "lote-reels-fundos", "REEL 06"),  # REEL (substitui card avulso)
     "2026-07-30": (["07_em-tuas-maos-pai.mp4"], "lote-reels-fundos", "REEL 07"),  # REEL (substitui card avulso)
