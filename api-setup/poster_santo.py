@@ -516,9 +516,9 @@ CAL_SANTO = {
         "story": "pedro_tomas_story.png", "story_lote": "lote-santo-pedro-tomas",
     },
     "2027-01-09": {
-        "feed": ["frase01_teresa_nao_tenhais_medo_sede_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
-        "feed_secao": "## FRASE 1 TERESA NAO TENHAIS MEDO SEDE",
-        "story": "frase01_teresa_nao_tenhais_medo_sede_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+        "feed": ["andre_corsini_card.png"], "feed_lote": "lote-santo-andre-corsini",
+        "feed_secao": "## ANDRE CORSINI",
+        "story": "andre_corsini_story.png", "story_lote": "lote-santo-andre-corsini",
     },
     "2027-01-11": {
         "feed": ["frase02_isabel_trindade_esquecer_me_de_mim_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
@@ -548,6 +548,16 @@ CAL_SANTO = {
 }
 # SEGUNDA peca do mesmo dia (data -> mesmo formato de CAL_SANTO). Postada logo depois da primeira.
 CAL_SANTO_2 = {
+    "2027-01-09": {
+        "feed": ["frase01_teresa_nao_tenhais_medo_sede_reel.mp4"], "feed_lote": "lote-frases-semanal-1612",
+        "feed_secao": "## FRASE 1 TERESA NAO TENHAIS MEDO SEDE",
+        "story": "frase01_teresa_nao_tenhais_medo_sede_story60.mp4", "story_lote": "lote-frases-semanal-1612",
+    },
+    "2027-01-10": {
+        "feed": ["batismo_card.png"], "feed_lote": "lote-santo-batismo-senhor",
+        "feed_secao": "## BATISMO DO SENHOR",
+        "story": "batismo_story.png", "story_lote": "lote-santo-batismo-senhor",
+    },
     "2027-01-04": {
         "feed": [], "feed_lote": "lote-santo-chavara",
         "story": "chavara_story2_polaroid.png", "story_lote": "lote-santo-chavara",
